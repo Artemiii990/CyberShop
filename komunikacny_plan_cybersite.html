@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Komunikačný plán – CyberSite</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .glass { background: rgba(255,255,255,0.08); backdrop-filter: blur(12px); }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-gray-950 via-blue-950 to-black text-white min-h-screen">
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 opacity-30 bg-[radial-gradient(circle_at_top,rgba(56,189,248,0.4),transparent_60%)]"></div>
+    <div class="relative max-w-7xl mx-auto px-6 py-24 text-center">
+      <h1 class="text-5xl md:text-6xl font-black tracking-tight mb-6">Komunikačný plán</h1>
+      <p class="text-xl text-gray-300 mb-3">Projekt: <span class="text-cyan-400 font-semibold">CyberShop</span></p>
+      <p class="text-gray-400 max-w-3xl mx-auto">Dokument popisuje hlavných stakeholderov, používané komunikačné nástroje a komunikačnú maticu projektu CyberSite.</p>
+    </div>
+  </section>
+
+  <!-- STAKEHOLDERS -->
+  <section class="max-w-7xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold mb-10 text-cyan-400">Stakeholderi projektu</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <div class="glass rounded-2xl p-6 shadow-xl">
+        <h3 class="text-xl font-semibold mb-3">Team Lead / Projektový manažér</h3>
+        <p class="text-gray-300 mb-2"><strong>Úloha:</strong> Riadenie projektu, plánovanie úloh, kontrola termínov.</p>
+        <p class="text-gray-400"><strong>Význam:</strong> Kľúčová osoba pre úspech projektu.</p>
+      </div>
+
+      <div class="glass rounded-2xl p-6 shadow-xl">
+        <h3 class="text-xl font-semibold mb-3">Frontend vývojár</h3>
+        <p class="text-gray-300 mb-2"><strong>Úloha:</strong> Implementácia používateľského rozhrania.</p>
+        <p class="text-gray-400"><strong>Význam:</strong> Zodpovedá za vizuál a použiteľnosť.</p>
+      </div>
+
+      <div class="glass rounded-2xl p-6 shadow-xl">
+        <h3 class="text-xl font-semibold mb-3">Backend vývojár</h3>
+        <p class="text-gray-300 mb-2"><strong>Úloha:</strong> Serverová logika, databáza, bezpečnosť.</p>
+        <p class="text-gray-400"><strong>Význam:</strong> Stabilita a ochrana dát.</p>
+      </div>
+
+      <div class="glass rounded-2xl p-6 shadow-xl">
+        <h3 class="text-xl font-semibold mb-3">Tester / QA</h3>
+        <p class="text-gray-300 mb-2"><strong>Úloha:</strong> Testovanie funkcií, hľadanie chýb.</p>
+        <p class="text-gray-400"><strong>Význam:</strong> Zabezpečuje kvalitu produktu.</p>
+      </div>
+
+      <div class="glass rounded-2xl p-6 shadow-xl">
+        <h3 class="text-xl font-semibold mb-3">Zákazník / Užívateľ</h3>
+        <p class="text-gray-300 mb-2"><strong>Úloha:</strong> Používa produkt, poskytuje spätnú väzbu.</p>
+        <p class="text-gray-400"><strong>Význam:</strong> Určuje požiadavky na systém.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section class="bg-black/50 py-16">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-10 text-cyan-400">Komunikačné nástroje</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="glass rounded-xl p-5">GitHub – verzovanie kódu, issues, dokumentácia</div>
+        <div class="glass rounded-xl p-5">Discord / MS Teams – denná tímová komunikácia</div>
+        <div class="glass rounded-xl p-5">Google Meet – online porady</div>
+        <div class="glass rounded-xl p-5">Trello / Jira – správa úloh</div>
+        <div class="glass rounded-xl p-5">E-mail – oficiálna komunikácia</div>
+        <div class="glass rounded-xl p-5">Messenger / WhatsApp – rýchle správy</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MATRIX -->
+  <section class="max-w-7xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold mb-10 text-cyan-400">Komunikačná matica</h2>
+
+    <div class="overflow-x-auto">
+      <table class="min-w-full glass rounded-2xl overflow-hidden">
+        <thead class="bg-cyan-500/20">
+          <tr>
+            <th class="p-4 text-left">Stakeholder</th>
+            <th class="p-4 text-left">Predmet</th>
+            <th class="p-4 text-left">Forma / Nástroj</th>
+            <th class="p-4 text-left">Frekvencia</th>
+            <th class="p-4 text-left">Zodpovedná osoba</th>
+            <th class="p-4 text-left">Účel / Cieľ</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-white/10">
+          <tr>
+            <td class="p-4">Team Lead – Tím</td>
+            <td class="p-4">Stav projektu, úlohy</td>
+            <td class="p-4">Discord, Trello</td>
+            <td class="p-4">Denne</td>
+            <td class="p-4">Team Lead</td>
+            <td class="p-4">Koordinácia práce</td>
+          </tr>
+          <tr>
+            <td class="p-4">Frontend – Backend</td>
+            <td class="p-4">Integrácia systému</td>
+            <td class="p-4">GitHub, Discord</td>
+            <td class="p-4">Podľa potreby</td>
+            <td class="p-4">Frontend dev</td>
+            <td class="p-4">Prepojenie častí projektu</td>
+          </tr>
+          <tr>
+            <td class="p-4">Tester – Tím</td>
+            <td class="p-4">Chyby, testovanie</td>
+            <td class="p-4">GitHub Issues</td>
+            <td class="p-4">Týždenne</td>
+            <td class="p-4">Tester</td>
+            <td class="p-4">Zvýšenie kvality</td>
+          </tr>
+          <tr>
+            <td class="p-4">Team Lead – Zákazník</td>
+            <td class="p-4">Požiadavky, výsledky</td>
+            <td class="p-4">E-mail, Meet</td>
+            <td class="p-4">1–2× mesačne</td>
+            <td class="p-4">Team Lead</td>
+            <td class="p-4">Spätná väzba</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-6 py-8 text-center text-gray-400">
+      <p>© 2025 CyberShop – Komunikačný plán projektu</p>
+    </div>
+  </footer>
+
+</body>
+</html>
